@@ -10,3 +10,10 @@
 .icon-delete{font-size:16px;padding:8px;white-space:nowrap}
 .icon-delete:hover{color:var(--danger)}
 @media(max-width:600px){.game-cover-detail{max-width:100%;height:260px;padding:8px}}
+
+#code-dialog h3{margin:0 0 8px;color:var(--dark)}
+#code-dialog p{margin:0 0 16px;color:var(--muted);line-height:1.45}
+#code-dialog .code-box{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:10px 12px}
+#code-dialog code{font-size:20px;font-weight:700;letter-spacing:.5px;color:var(--teal);word-break:break-all;user-select:all}
+#code-dialog .actions{display:flex;justify-content:flex-end;margin-top:18px}
+.friend-stats-inline{margin-top:10px;padding:10px 12px;background:var(--soft);border:1px solid var(--border);border-radius:12px}

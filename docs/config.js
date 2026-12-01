@@ -2,5 +2,5 @@
 window.TFY_CONFIG = Object.freeze({
   supabaseUrl: 'https://dagarcpcxogmodeqnvot.supabase.co',
   supabasePublishableKey: 'sb_publishable_fVDk3BIQl8l5Fd8KR0ihBg_eevPD21S',
-  gradioApiUrl: 'https://c7dbfc4de7945ce186.gradio.live' // PEGA AQUÍ https://xxxxxxxx.gradio.live cuando ejecutes la FASE 25.1
+  gradioApiUrl: 'https://6b1a9ddebcc2610c82.gradio.live' // PEGA AQUÍ https://xxxxxxxx.gradio.live cuando ejecutes la FASE 25.1
 });
