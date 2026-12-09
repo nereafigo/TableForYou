@@ -1,6 +1,6 @@
 /* Clave PUBLICABLE. No incluir jamás sb_secret_, service_role ni contraseñas aquí. */
 window.TFY_CONFIG = Object.freeze({
-  supabaseUrl: 'https://dagarcpcxogmodeqnvot.supabase.co',
-  supabasePublishableKey: 'sb_publishable_fVDk3BIQl8l5Fd8KR0ihBg_eevPD21S',
-  gradioApiUrl: 'https://35e3b6079a48f0a939.gradio.live' // PEGA AQUÍ https://xxxxxxxx.gradio.live cuando ejecutes la FASE 25.1
+  supabaseUrl: 'https://miolvskcklppkkfweefs.supabase.co',
+  supabasePublishableKey: 'sb_publishable_fIiyfb_0CzNB4oqUiirxzw_cw5_d8sa',
+  gradioApiUrl: 'https://4de4572fbf7724491e.gradio.live' // PEGA AQUÍ https://xxxxxxxx.gradio.live cuando ejecutes la FASE 25.1
 });
