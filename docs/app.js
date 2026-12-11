@@ -1,6 +1,3 @@
-/* Table For You — Web única; interfaz inspirada en el HTML de Isma.
-   Toda operación de datos utiliza Supabase Auth + políticas RLS del usuario.
-   Nunca emplear claves secretas en este archivo. */
 'use strict';
 const $ = (s,root=document)=>root.querySelector(s);
 const $$=(s,root=document)=>[...root.querySelectorAll(s)];
